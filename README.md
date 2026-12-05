@@ -47,6 +47,13 @@ sozinho, parando para você aprovar o roteiro e a prévia.
 4. Abra o Claude Code nessa pasta e peça: `faz um Reels sobre <tema>`. Ele para para você aprovar o roteiro e entrega
    o vídeo como prévia, nunca posta sozinho.
 
+Para montar no Remotion, instale também a skill oficial do Remotion
+([remotion-dev/skills](https://github.com/remotion-dev/skills)), que ensina o Claude a escrever o código do vídeo:
+
+```powershell
+npx skills add remotion-dev/skills
+```
+
 Contas necessárias: Google AI Pro (Gemini/Nano Banana Pro), Grok (xAI), ElevenLabs. A chave da ElevenLabs fica na
 variável de ambiente `ELEVENLABS_API_KEY`, nunca escrita em arquivo.
 

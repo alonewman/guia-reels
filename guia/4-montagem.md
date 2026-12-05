@@ -56,3 +56,7 @@ ffmpeg -i reel.mp4 -vf "fps=1,scale=240:-1,tile=6x8" -frames:v 1 prancha.png
 Cada Reels vira uma pasta com `roteiro.md`, `clipes/`, o áudio e um `peca.json` que descreve os planos (qual clipe,
 de que segundo, que zoom) e as camadas (título, chat, notificação, carimbo, pílula, cartão), com os tempos amarrados às
 falas. O Claude escreve o `peca.json`, renderiza e você só olha a prévia.
+
+Antes, instale a skill oficial do Remotion ([remotion-dev/skills](https://github.com/remotion-dev/skills)):
+`npx skills add remotion-dev/skills`. Ela ensina o Claude a criar o projeto, as legendas e o render; este guia
+ensina o estilo.
